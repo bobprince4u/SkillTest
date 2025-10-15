@@ -44,7 +44,7 @@ const App: React.FC = () => {
   };
 
   const runSearch = () => {
-    if (!start || !end) return alert("Please select start and end points.");
+    if (!start || !end) return alert("Select start and end points.");
 
     const numericGrid = grid.map((row) =>
       row.map((cell) => (cell === "wall" ? 1 : 0))
